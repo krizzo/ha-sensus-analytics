@@ -48,6 +48,12 @@ ha-sensus-analytics/
 │       ├── const.py         # Domain, scan intervals, etc.
 │       ├── manifest.json    # HACS info and requirements
 │       └── config_flow.py   # The UI popup for username/password
+├── tests/
+│   ├── __init__.py
+│   ├── conftest.py          # Global test fixtures
+│   ├── test_api.py          # Logic tests
+│   ├── test_config_flow.py  # Tests the UI setup
+│   └── test_init.py         # Tests setup/unload
 ├── README.md
 └── LICENSE
 ```

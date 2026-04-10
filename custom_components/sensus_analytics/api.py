@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import aiohttp
-import async_timeout
+import asyncio
 from .const import LOGGER, BASE_URL_FORMAT
 
 
@@ -37,7 +37,7 @@ class SensusApiClient:
         }
 
         try:
-            async with async_timeout.timeout(10):
+            async with asyncio.timeout(10):
                 response = await self._session.post(url, data=payload)
 
                 # Sensus usually redirects to index/dashboard on success
@@ -59,7 +59,7 @@ class SensusApiClient:
         # for usage and meter identifiers.
         url = f"{self._base_url}/api/v1/usage"  # Placeholder for actual endpoint
 
-        async with async_timeout.timeout(10):
+        async with asyncio.timeout(10):
             response = await self._session.get(url)
             response.raise_for_status()
             return await response.json()
