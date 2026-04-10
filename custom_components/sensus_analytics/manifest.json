@@ -1,0 +1,14 @@
+{
+  "domain": "sensus_analytics",
+  "name": "Sensus Analytics",
+  "codeowners": ["@krizzo"],
+  "config_flow": true,
+  "documentation": "https://github.com/krizzo/ha-sensus-analytics",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "version": "0.0.1",
+  "requirements": [],
+  "dependencies": [],
+  "after_dependencies": [],
+  "loggers": ["custom_components.sensus_analytics"]
+}
