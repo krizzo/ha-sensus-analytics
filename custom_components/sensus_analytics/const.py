@@ -7,7 +7,7 @@ LOGGER: Logger = getLogger(__package__)
 DOMAIN = "sensus_analytics"
 
 # Configuration Keys
-CONF_PORTAL_SUBDOMAIN = "portal_subdomain"
+CONF_PORTAL_URL = "portal_url"
 CONF_USER_ID = "user_id"
 CONF_PASSWORD = "password"
 
@@ -15,11 +15,24 @@ CONF_PASSWORD = "password"
 DEFAULT_SCAN_INTERVAL = 60  # Minutes
 
 # API Endpoints
-# Note: Sensus appears to use a subdomain-based URL structure
-#       We may need to take a raw URL instead if this doesn't work and people use this.
-BASE_URL_FORMAT = "https://my-{subdomain}.sensus-analytics.com"
-LOGIN_ENDPOINT = "/login.html"
-DATA_ENDPOINT = "/api/v1/usage" # Need to verify this against the portal's XHR requests
+# URL structure confirmed via browser capture against my-spf.sensus-analytics.com.
+# Users provide the full base URL (e.g. https://my-spf.sensus-analytics.com).
+
+# Spring Security form-login endpoint — portal POSTs j_username + j_password here.
+LOGIN_ENDPOINT = "/j_spring_security_check"
+
+# Returns account number and device IDs scoped to a commodity.
+# POST body: {"accountNumber": "...", "meterTypeByValue": "water"|"electric"}
+ACCOUNT_DETAILS_ENDPOINT = "/account/details"
+
+# Returns the usage widget for one device.
+# POST body: {"group":"dashboard","accountNumber":"...","widgetIds":["usage"],
+#             "deviceId":"...","minSize":1,"maxSize":4,
+#             "touch":false,"desktop":true,"meterCount":<N>}
+WIDGET_BYPAGE_ENDPOINT_FORMAT = "/{commodity}/widget/byPage"
+
+# Commodities tracked on this portal (gas is a separate system).
+SUPPORTED_COMMODITIES = ["water", "electric"]
 
 # Platforms supported
 PLATFORMS = ["sensor", "binary_sensor"]

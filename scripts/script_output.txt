@@ -1,0 +1,301 @@
+Target portal: https://my-spf.sensus-analytics.com
+Output also saved to: /home/krizzo/repos/public.github.com/krizzo/ha-sensus-analytics/scripts/script_output.txt
+Username/email: 
+Opening https://my-spf.sensus-analytics.com …
+
+Login form action: j_spring_security_check
+  Filled j_username
+  Filled j_password
+
+Credentials filled in. You have 3 seconds to verify before submitting …
+  XHR POST → https://my-spf.sensus-analytics.com/account/details  body='{"accountNumber":"16401901","meterTypeByValue":"water"}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/names  body='{"group":"dashboard","accountNumber":"16401901","deviceId":"92871681","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["notifications"],"deviceId":"92871681","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["alerts"],"deviceId":"92871681","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["usage"],"deviceId":"92871681","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["threshold"],"deviceId":"92871681","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+
+On initial dashboard — waiting 8 seconds for XHR calls …
+Account number from URL: 16401901
+Devices from account/details: ['93799790', '92871681']
+
+Navigating → water / device 93799790 …
+  XHR POST → https://my-spf.sensus-analytics.com/account/details  body='{"accountNumber":"16401901","meterTypeByValue":"water"}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/names  body='{"group":"dashboard","accountNumber":"16401901","deviceId":"93799790","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/names  body='{"group":"dashboard","accountNumber":"16401901","deviceId":"93799790","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["notifications"],"deviceId":"93799790","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["alerts"],"deviceId":"93799790","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["usage"],"deviceId":"93799790","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["threshold"],"deviceId":"93799790","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["notifications"],"deviceId":"93799790","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["alerts"],"deviceId":"93799790","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["usage"],"deviceId":"93799790","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+  XHR POST → https://my-spf.sensus-analytics.com/water/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["threshold"],"deviceId":"93799790","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":2}'
+
+Navigating → electric / device 93799790 …
+  XHR POST → https://my-spf.sensus-analytics.com/account/details  body='{"accountNumber":"16401901","meterTypeByValue":"electric"}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/names  body='{"group":"dashboard","accountNumber":"16401901","deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/names  body='{"group":"dashboard","accountNumber":"16401901","deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["notifications"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["alerts"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["usage"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["threshold"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["notifications"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["alerts"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["usage"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["threshold"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+
+Navigating → electric / device 92871681 …
+  XHR POST → https://my-spf.sensus-analytics.com/account/details  body='{"accountNumber":"16401901","meterTypeByValue":"electric"}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/names  body='{"group":"dashboard","accountNumber":"16401901","deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/names  body='{"group":"dashboard","accountNumber":"16401901","deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["notifications"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["alerts"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["usage"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["threshold"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["notifications"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["alerts"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["usage"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+  XHR POST → https://my-spf.sensus-analytics.com/electric/widget/byPage  body='{"group":"dashboard","accountNumber":"16401901","widgetIds":["threshold"],"deviceId":"1N6040028599","minSize":1,"maxSize":4,"touch":false,"desktop":true,"meterCount":1}'
+
+============================================================
+  LOGIN POST REQUEST
+============================================================
+  URL:    https://my-spf.sensus-analytics.com/j_spring_security_check
+  Method: POST
+  Form fields sent:
+    j_username = ['lifeforce4@gmail.com']
+    j_password = ***
+
+============================================================
+  FINAL URL AFTER LOGIN
+============================================================
+  https://my-spf.sensus-analytics.com/main.html#/dashboard/16401901/electric/1N6040028599
+  Auth success (heuristic): True
+
+============================================================
+  SESSION COOKIES
+============================================================
+  _cfuvid=a5M4Aj.LcFtI…  (domain=.highcharts.com)
+  JSESSIONID=A318DDC55B6E…  (domain=my-spf.sensus-analytics.com)
+  utilityPhone=801-804-4500…  (domain=my-spf.sensus-analytics.com)
+  utilityName=Spanish%20Fo…  (domain=my-spf.sensus-analytics.com)
+  utilityTimezone=America%2FDe…  (domain=my-spf.sensus-analytics.com)
+  defaultUnits=rain%3DINCHE…  (domain=my-spf.sensus-analytics.com)
+  widgetOrderWATER=Usage%2CMAct…  (domain=my-spf.sensus-analytics.com)
+  widgetOrderGAS=Usage%2CMAct…  (domain=my-spf.sensus-analytics.com)
+  widgetOrderELECTRIC=Usage%2CMAct…  (domain=my-spf.sensus-analytics.com)
+  disclaimers=true…  (domain=my-spf.sensus-analytics.com)
+  theme=white…  (domain=my-spf.sensus-analytics.com)
+  utilityLinks=%7B%22paybil…  (domain=my-spf.sensus-analytics.com)
+  AWSALB=BvxSiDd7R5ol…  (domain=my-spf.sensus-analytics.com)
+  AWSALBCORS=BvxSiDd7R5ol…  (domain=my-spf.sensus-analytics.com)
+
+============================================================
+  JSON XHR / FETCH RESPONSES
+============================================================
+
+  URL:    https://my-spf.sensus-analytics.com/account/details
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "account": {"accountNumber": "16401901", "customerName": "RIZZO, KYLE JAMES & SAMANTHA", "address": {"line1": "2457 E 1900 S ^", "zip": "84660", "city": "SPANISH FORK", "state": "UT"}, "cpEnabled": false}, "devices": {"93799790": {"address": {"line1": "2457 E 1900 S ^", "zip": "84660", "city": "SPANISH FORK", "state": "UT", "lat": 40.085335, "lon": -111.613335}, "label": "House", "state": "ACTIVE"}, "92871681": {"address": {"line1": "2457 E 1900 S ^", "zip": "84660", "city": "SPANISH FORK", "state": "UT", "lat": 40.085335, "lon": -111.613335}, "label": "Yard", "state": "ACTIVE"}}, "deviceIdList": ["92871681", "93799790"], "alertCount": 0, "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true
+  Status: 200
+  Body (first 2000 chars):
+    {}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/names
+  Status: 200
+  Body (first 2000 chars):
+    {"operationSuccess": true, "errors": [], "data": {"names": ["notifications", "alerts", "usage", "threshold"]}}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "usage", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "series": [{"key": "current", "value": {"month": "current", "start": 1774072800000, "end": 1776405599999, "value": 5730.0}}, {"key": "last", "value": {"month": "last", "start": 1771657200000, "end": 1774072799000, "value": 0.0}}], "data": {"summary": 5730.0, "from": "GAL", "deviceId": "92871681"}, "commodity": "water"}, {"id": "usageinfo", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "alerts", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"alerts": [], "total": 0, "deviceId": "92871681"}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "notifications", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"total": 0, "notifications": []}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "threshold", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"showToday": true, "noThreshold": true, "id": "92871681", "lastRead": 1776405599999}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/account/details
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "account": {"accountNumber": "16401901", "customerName": "RIZZO, KYLE JAMES & SAMANTHA", "address": {"line1": "2457 E 1900 S ^", "zip": "84660", "city": "SPANISH FORK", "state": "UT"}, "cpEnabled": false}, "devices": {"93799790": {"address": {"line1": "2457 E 1900 S ^", "zip": "84660", "city": "SPANISH FORK", "state": "UT", "lat": 40.085335, "lon": -111.613335}, "label": "House", "state": "ACTIVE"}, "92871681": {"address": {"line1": "2457 E 1900 S ^", "zip": "84660", "city": "SPANISH FORK", "state": "UT", "lat": 40.085335, "lon": -111.613335}, "label": "Yard", "state": "ACTIVE"}}, "deviceIdList": ["93799790", "92871681"], "alertCount": 0, "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/names
+  Status: 200
+  Body (first 2000 chars):
+    {"operationSuccess": true, "errors": [], "data": {"names": ["notifications", "alerts", "usage", "threshold"]}}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/names
+  Status: 200
+  Body (first 2000 chars):
+    {"operationSuccess": true, "errors": [], "data": {"names": ["notifications", "alerts", "usage", "threshold"]}}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "alerts", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"alerts": [], "total": 0, "deviceId": "93799790"}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "usage", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "series": [{"key": "current", "value": {"month": "current", "start": 1774072800000, "end": 1776405599999, "value": 2819.0}}, {"key": "last", "value": {"month": "last", "start": 1771657200000, "end": 1774072799000, "value": 2684.0}}], "data": {"summary": 2819.0, "from": "GAL", "deviceId": "93799790"}, "commodity": "water"}, {"id": "usageinfo", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "notifications", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"total": 0, "notifications": []}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "notifications", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"total": 0, "notifications": []}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "alerts", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"alerts": [], "total": 0, "deviceId": "93799790"}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "usage", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "series": [{"key": "current", "value": {"month": "current", "start": 1774072800000, "end": 1776405599999, "value": 2819.0}}, {"key": "last", "value": {"month": "last", "start": 1771657200000, "end": 1774072799000, "value": 2684.0}}], "data": {"summary": 2819.0, "from": "GAL", "deviceId": "93799790"}, "commodity": "water"}, {"id": "usageinfo", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "threshold", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"showToday": true, "noThreshold": true, "id": "93799790", "lastRead": 1776405599999}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/water/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "threshold", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"showToday": true, "noThreshold": true, "id": "93799790", "lastRead": 1776405599999}, "commodity": "water"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/account/details
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "account": {"accountNumber": "16401901", "customerName": "RIZZO, KYLE JAMES & SAMANTHA", "address": {"line1": "2457 E 1900 S ^", "zip": "84660", "city": "SPANISH FORK", "state": "UT"}, "cpEnabled": false}, "devices": {"1N6040028599": {"address": {"line1": "2457 E 1900 S ^", "zip": "84660", "city": "SPANISH FORK", "state": "UT", "lat": 40.085403, "lon": -111.61354}, "label": "House", "state": "ACTIVE"}}, "deviceIdList": ["1N6040028599"], "alertCount": 0, "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/names
+  Status: 200
+  Body (first 2000 chars):
+    {"operationSuccess": true, "errors": [], "data": {"names": ["notifications", "alerts", "usage", "threshold"]}}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/names
+  Status: 200
+  Body (first 2000 chars):
+    {"operationSuccess": true, "errors": [], "data": {"names": ["notifications", "alerts", "usage", "threshold"]}}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "usage", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "series": [{"key": "current", "value": {"month": "current", "start": 1774072800000, "end": 1776405599999, "value": 1362.0}}, {"key": "last", "value": {"month": "last", "start": 1771657200000, "end": 1774072799000, "value": 1507.0}}], "data": {"summary": 1362.0, "from": "KWH", "deviceId": "1N6040028599"}, "commodity": "electric"}, {"id": "usageinfo", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "alerts", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"alerts": [], "total": 0, "deviceId": "1N6040028599"}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "notifications", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"total": 0, "notifications": []}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "notifications", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"total": 0, "notifications": []}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "alerts", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"alerts": [], "total": 0, "deviceId": "1N6040028599"}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "usage", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "series": [{"key": "current", "value": {"month": "current", "start": 1774072800000, "end": 1776405599999, "value": 1362.0}}, {"key": "last", "value": {"month": "last", "start": 1771657200000, "end": 1774072799000, "value": 1507.0}}], "data": {"summary": 1362.0, "from": "KWH", "deviceId": "1N6040028599"}, "commodity": "electric"}, {"id": "usageinfo", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "threshold", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"showToday": true, "noThreshold": true, "id": "1N6040028599", "lastRead": 1776405599999}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "threshold", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"showToday": true, "noThreshold": true, "id": "1N6040028599", "lastRead": 1776405599999}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/account/details
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "account": {"accountNumber": "16401901", "customerName": "RIZZO, KYLE JAMES & SAMANTHA", "address": {"line1": "2457 E 1900 S ^", "zip": "84660", "city": "SPANISH FORK", "state": "UT"}, "cpEnabled": false}, "devices": {"1N6040028599": {"address": {"line1": "2457 E 1900 S ^", "zip": "84660", "city": "SPANISH FORK", "state": "UT", "lat": 40.085403, "lon": -111.61354}, "label": "House", "state": "ACTIVE"}}, "deviceIdList": ["1N6040028599"], "alertCount": 0, "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/names
+  Status: 200
+  Body (first 2000 chars):
+    {"operationSuccess": true, "errors": [], "data": {"names": ["notifications", "alerts", "usage", "threshold"]}}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/names
+  Status: 200
+  Body (first 2000 chars):
+    {"operationSuccess": true, "errors": [], "data": {"names": ["notifications", "alerts", "usage", "threshold"]}}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "alerts", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"alerts": [], "total": 0, "deviceId": "1N6040028599"}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "usage", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "series": [{"key": "current", "value": {"month": "current", "start": 1774072800000, "end": 1776405599999, "value": 1362.0}}, {"key": "last", "value": {"month": "last", "start": 1771657200000, "end": 1774072799000, "value": 1507.0}}], "data": {"summary": 1362.0, "from": "KWH", "deviceId": "1N6040028599"}, "commodity": "electric"}, {"id": "usageinfo", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "notifications", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"total": 0, "notifications": []}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "notifications", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"total": 0, "notifications": []}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "usage", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "series": [{"key": "current", "value": {"month": "current", "start": 1774072800000, "end": 1776405599999, "value": 1362.0}}, {"key": "last", "value": {"month": "last", "start": 1771657200000, "end": 1774072799000, "value": 1507.0}}], "data": {"summary": 1362.0, "from": "KWH", "deviceId": "1N6040028599"}, "commodity": "electric"}, {"id": "usageinfo", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "alerts", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"alerts": [], "total": 0, "deviceId": "1N6040028599"}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "threshold", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"showToday": true, "noThreshold": true, "id": "1N6040028599", "lastRead": 1776405599999}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+  URL:    https://my-spf.sensus-analytics.com/electric/widget/byPage
+  Status: 200
+  Body (first 2000 chars):
+    {"messageList": [], "operationSuccess": true, "widgetList": [{"id": "threshold", "premium": false, "size": 0, "dataIdentifier": null, "summary": null, "data": {"showToday": true, "noThreshold": true, "id": "1N6040028599", "lastRead": 1776405599999}, "commodity": "electric"}], "errors": [], "messageInfoList": [], "messageIterator": []}
+
+============================================================
+  DONE
+============================================================
+  Copy the URL and JSON body above into api.py / const.py.
